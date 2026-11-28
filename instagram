@@ -1,10 +1,21 @@
 #Instagram
 #I recommend you to use DNS-Blocker-for-Pihole/facebook at the same time.
+0.0.0.0 b.i.instagram.com
+0.0.0.0 gateway.instagram.com
 0.0.0.0 graph.facebook.com
 0.0.0.0 graph.instagram.com
 0.0.0.0 graph-fallback.instagram.com
 0.0.0.0 instagram.com
 0.0.0.0 instagram.fhnd3-1.fna.fbcdn.net
 0.0.0.0 instagram.fhnd3-2.fna.fbcdn.net
+0.0.0.0 instagram.fsrg9-1.fna.fbcdn.net
 0.0.0.0 i.instagram.com
 0.0.0.0 i-fallback.instagram.com
+0.0.0.0 scontent.cdninstagram.com
+0.0.0.0 scontent-fallback.cdninstagram.com
+0.0.0.0 scontent-itm1-1.cdninstagram.com
+0.0.0.0 scontent-nrt1-1.cdninstagram.com
+0.0.0.0 scontent-nrt6-1.cdninstagram.com
+0.0.0.0 test-gateway.instagram.com
+0.0.0.0 z-p42-static.cdninstagram.com
+0.0.0.0 z-p42.graph.instagram.com
