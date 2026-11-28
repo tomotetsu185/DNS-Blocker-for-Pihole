@@ -55,6 +55,9 @@
 0.0.0.0 www.wargaming.net
 0.0.0.0 wargaming.net
 
+#wplace
+0.0.0.0 wplace.live
+
 #x
 0.0.0.0 abs.twimg.com
 0.0.0.0 api.x.com
