@@ -3,6 +3,7 @@
 0.0.0.0 edge-mqtt.facebook.com
 0.0.0.0 edge-mqtt-fallback.facebook.com
 0.0.0.0 graph.facebook.com
+0.0.0.0 graph-fallback.facebook.com
 0.0.0.0 lookaside.facebook.com
 0.0.0.0 zm-gateway.facebook.com
 0.0.0.0 z-m-gateway.facebook.com
